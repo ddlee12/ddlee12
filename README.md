@@ -12,14 +12,24 @@
 | **Life Dashboard** | 오늘의 과제와 장기 목표·일정이 분리됨 | 모바일 체크·미루기, 전날 계획 이어가기, 주간·목표 진척 일관성 | [PO 사례](https://github.com/ddlee12/life-dashboard-portfolio) |
 | **Your Pattern** | 개인화 사주 해석을 한국어·영어 제품 경험으로 탐색 | 개인화 리포트 범위, 가상 결과 리뷰, 구현 완료·미완료 범위 구분 | [PO 사례](https://github.com/ddlee12/your-pattern-portfolio) |
 
+## 실제 결과물 보기
+
+[세 프로젝트 데모·근거 모음](https://danny-product-demos.dlee21.chatgpt.site)
+
+- [비캠 · 서비스와 개선 사례](https://danny-product-demos.dlee21.chatgpt.site/beyond-campus.html)
+- [대시보드 · 가상 과제 데모와 전후 개념 화면](https://danny-product-demos.dlee21.chatgpt.site/dashboard.html)
+- [사주 · 가상 인물 한국어/영어 데모와 검증](https://danny-product-demos.dlee21.chatgpt.site/saju.html)
+
+대시보드 전후 화면은 가상 데이터로 재구성한 개념 화면입니다. 대시보드 운영 원본의 회귀 테스트를 직접 실행한 결과와 새 데모의 브라우저 검증을 각 저장소에 기록했습니다. 사주는 고정 샘플 데모입니다.
+
 ## Read the work
 
 각 저장소는 **문제 → 역할 → 제품 판단과 트레이드오프 → 개선 기록 → 검증 기준** 순서로 읽을 수 있습니다. 기획·개선 요청, 현재 확인한 구현 상태, 향후 검증 계획을 구분해 기록했습니다.
 
 - [Beyond CampUS 서비스](https://beyond-campus.dlee21.chatgpt.site)
 - [Your Pattern 공개 리뷰 스냅샷](https://your-pattern-review-oct30.dlee21.chatgpt.site): 가상 인물 결과를 보여주는 읽기 전용 페이지이며 최신 구현 전체와 다를 수 있습니다.
-- Life Dashboard: 실제 일정과 목표를 보호하기 위해 소유자 전용으로 유지합니다.
+- Life Dashboard 운영본: 실제 일정과 목표를 보호하기 위해 소유자 전용으로 유지합니다. 가상 데이터 데모는 위 링크에서 체험할 수 있습니다.
 
 ## About these repositories
 
-공개 저장소에는 PO 사례 문서를 새로 작성했습니다. 운영 소스 코드의 공개 미러나 실행 가능한 앱 배포본은 아닙니다. 실제 사용자 정보·개인 일정·API 키·환경변수·DB·운영 로그와 원본 Git 이력은 포함하지 않습니다. 확인되지 않은 매출·전환율·사용성 개선 수치는 기재하지 않았습니다.
+공개 저장소에는 PO 사례, 검증 기록과 별도로 작성한 공개 데모 HTML/CSS/JavaScript가 있습니다. 각 저장소의 `demo/index.html`을 내려받아 브라우저에서 열 수 있습니다. 운영 서버 코드나 운영 저장소의 미러는 아닙니다. 실제 사용자 정보·개인 일정·API 키·환경변수·DB·운영 로그와 원본 Git 이력은 포함하지 않습니다. 확인되지 않은 매출·전환율·사용성 개선 수치는 기재하지 않았습니다.
