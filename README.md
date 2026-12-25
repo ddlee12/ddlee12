@@ -17,6 +17,23 @@ I work across healthcare, education, and AI products, connecting user workflows 
 
 [Explore Beyond CampUS](https://beyond-campus.dlee21.chatgpt.site) · [Explore WeToon](https://wetoon.ai)
 
+## Personal products & prototypes
+
+### Beyond CampUS · 유학 의사결정 지원
+학생의 강점과 가족의 조건을 설문으로 수집하고, 적합성 리포트와 상담으로 연결하는 서비스입니다. 서비스 기획부터 AI 도구를 활용한 구현, 리포트 전달과 운영 흐름 개선까지 진행합니다.
+
+[서비스 보기](https://beyond-campus.dlee21.chatgpt.site)
+
+### Your Pattern · 개인화 사주 해석 프로토타입
+한국어·영어 개인화 사주 해석을 탐색하는 개인 프로젝트입니다. GitHub 소스는 비공개이며, 공개 리뷰 페이지는 랜딩과 가상 인물의 무료 결과를 보여주는 읽기 전용 스냅샷입니다.
+
+[공개 리뷰 스냅샷 보기 · 현재 제품 전체와 다를 수 있음](https://your-pattern-review-oct30.dlee21.chatgpt.site)
+
+### Danny · 2027 Life Dashboard
+연간 목표, 주간 과제, 데일리 체크리스트와 일정을 연결하는 개인용 대시보드입니다. 모바일에서 완료·추가·미루기, 과제와 목표 진척의 연결, iCloud 일정 연동을 중심으로 개선해 왔습니다.
+
+개인 일정과 목표가 포함된 실제 서비스는 소유자 전용으로 운영합니다. 공개 데모는 제공하지 않습니다.
+
 ## How I approach product work
 
 - **Start with the workflow.** 사용자가 어떤 상황에서 무엇을 끝내야 하는지 정의하고, AI 기능을 그 과정에 배치합니다.
