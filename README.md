@@ -10,11 +10,11 @@ My strength is turning a product question into **something people can try**, so 
 
 | Project | Product question | Try it | Decisions, code and validation |
 | --- | --- | --- | --- |
-| **Life Dashboard** | Can connecting daily tasks to goals make progress easier to understand? | [Interactive demo · Korean UI](https://danny-product-demos.dlee21.chatgpt.site/dashboard.html) | [Case study](https://github.com/ddlee12/life-dashboard-portfolio) |
+| **Life Dashboard** | Can connecting daily tasks to goals make progress easier to understand? | [Interactive demo · English](https://danny-product-demos.dlee21.chatgpt.site/dashboard.html) | [Case study](https://github.com/ddlee12/life-dashboard-portfolio) |
 | **Beyond CampUS** | Can a report based on a family's circumstances help them evaluate studying abroad? | [Live service · Korean](https://beyondcampus.co.kr/) | [Case study](https://github.com/ddlee12/beyond-campus-portfolio) |
-| **Your Pattern** | Can users understand personalized content and identify a useful next step? | [Product walkthrough · Korean](https://your-pattern-review-oct30.dlee21.chatgpt.site) | [Case study and bilingual sample](https://github.com/ddlee12/your-pattern-portfolio) |
+| **Your Pattern** | Can users understand personalized content and identify a useful next step? | [Interactive sample · English](https://danny-product-demos.dlee21.chatgpt.site/saju.html) | [Case study and sample](https://github.com/ddlee12/your-pattern-portfolio) |
 
-**Have one minute? Start with the dashboard.** Add a task, postpone it, move to the next day and mark it complete. Goal and weekly counts update together, and the state survives a refresh. The case study includes an English guide to the Korean controls. [View the code](https://github.com/ddlee12/life-dashboard-portfolio/blob/main/demo/index.html)
+**Have one minute? Start with the dashboard.** Add a task, postpone it, move to the next day and mark it complete. Goal and weekly counts update together, and the state survives a refresh. The portfolio demos and their controls are in English. [View the code](https://github.com/ddlee12/life-dashboard-portfolio/blob/main/demo/index.html)
 
 ## How I work with AI
 
